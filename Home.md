@@ -1,5 +1,6 @@
 Q:How to reset AUTO_INCREMENT in MySQL?
-A:> SET  @num := 0;
+A:
+> SET  @num := 0;
 
 > UPDATE your_table SET id = @num := (@num+1);
 
